@@ -6,12 +6,12 @@ Feel free to explore the different sections and pages to learn more. If you have
 
 ## Getting Started
 
-If you're new to this project, you can start by checking out the [README](/README.md) for an overview of the project and features.
+If you're new to this project, you can start by checking out the [README](https://github.com/Vladislp/spacex-cargo-planner/blob/main/README.md#spacex-cargo-planner) for an overview of the project and features.
 
 ## Documentation
 
-- [How to Install](/README.md)
-- [Usage Examples](/README.md)
+- [How to Install](https://github.com/Vladislp/spacex-cargo-planner/blob/main/README.md#get-started)
+- [Usage Examples](https://github.com/Vladislp/spacex-cargo-planner/blob/main/README.md#usage)
 
 ## Contributing
 
